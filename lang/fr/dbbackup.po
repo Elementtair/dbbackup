@@ -1,0 +1,74 @@
+#
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=(n > 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+
+msgid "Database backup nav"
+msgstr "Sauvegarde BDD"
+
+msgid "Database backup title"
+msgstr "Sauvegarde & Restauration de la base de données"
+
+msgid "Export legend"
+msgstr "Exporter la base de données"
+
+msgid "Export info"
+msgstr "Télécharge une sauvegarde complète (structure et données) des tables du forum."
+
+msgid "Exclude search label"
+msgstr "Alléger la sauvegarde : exclure les données de l'index de recherche (reconstructible dans Maintenance)"
+
+msgid "Compress gzip label"
+msgstr "Compresser le fichier au format GZIP (.sql.gz)"
+
+msgid "Download backup btn"
+msgstr "Télécharger la sauvegarde"
+
+msgid "Import info warning"
+msgstr "ATTENTION : Cette action écrasera intégralement les tables actuelles du forum par le contenu du fichier importé. Le forum passera automatiquement en mode maintenance pendant l'opération."
+
+msgid "Import legend"
+msgstr "Restaurer une sauvegarde (.sql ou .sql.gz)"
+
+msgid "Import file caption"
+msgstr "Fichier de sauvegarde à importer"
+
+msgid "Import confirm label"
+msgstr "Je confirme vouloir remplacer la base de données actuelle"
+
+msgid "Import submit btn"
+msgstr "Importer et remplacer la base"
+
+msgid "Default maintenance restore msg"
+msgstr "Restauration de la base de données en cours. Merci de patienter quelques instants."
+
+msgid "Err post max size"
+msgstr "Le fichier dépasse la taille maximale autorisée par le serveur (post_max_size)."
+
+msgid "Err no confirm"
+msgstr "Vous devez cocher la case de confirmation."
+
+msgid "Err upload code %s"
+msgstr "Erreur lors du téléversement du fichier (code : %s)."
+
+msgid "Err invalid extension"
+msgstr "Le fichier doit obligatoirement porter l'extension .sql ou .sql.gz."
+
+msgid "Err zlib missing"
+msgstr "L'extension PHP zlib n'est pas activée sur ce serveur pour lire les fichiers .gz."
+
+msgid "Err invalid token"
+msgstr "Jeton de sécurité invalide."
+
+msgid "Err sql import %s"
+msgstr "Erreur SQL lors de l'import : %s"
+
+msgid "Success restore banner %s"
+msgstr "Base de données restaurée avec succès (%s requêtes exécutées)."
+
+msgid "Success restore body %s"
+msgstr "La restauration est terminée (%s requêtes exécutées)."

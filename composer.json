@@ -1,0 +1,44 @@
+{
+    "name": "custom/dbbackup",
+    "description": "Export et import complet de la base de données depuis l'administration ForkBB.",
+    "type": "forkbb-extension",
+    "version": "1.0.0",
+    "time": "2026-12-10",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Elementair / Gemini"
+        }
+    ],
+    "extra": {
+        "display-name": "Sauvegarde Base de Données",
+        "requirements": {
+            "php": ">=8.2.0"
+        },
+        "autoload": [
+            {
+                "prefix": "ForkBB\\Ext\\DbBackup\\",
+                "path": "src"
+            }
+        ],
+        "config": {
+            "shared": {
+                "AdminDbBackup": {
+                    "class": "\\ForkBB\\Ext\\DbBackup\\Pages\\AdminDbBackup::class"
+                }
+            }
+        },
+        "events": [
+            {
+                "name": "Controllers\\Routing:routing:beforeRoute",
+                "priority": 0,
+                "listener": "ForkBB\\Ext\\DbBackup\\Event\\Listener"
+            },
+            {
+                "name": "Pages\\Admin:aNavigation:after",
+                "priority": 0,
+                "listener": "ForkBB\\Ext\\DbBackup\\Event\\Listener"
+            }
+        ]
+    }
+}

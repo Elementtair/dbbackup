@@ -1,0 +1,74 @@
+#
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+msgid "Database backup nav"
+msgstr "Database Backup"
+
+msgid "Database backup title"
+msgstr "Database Backup & Restore"
+
+msgid "Export legend"
+msgstr "Export database"
+
+msgid "Export info"
+msgstr "Download a full backup (structure and data) of the forum database tables."
+
+msgid "Exclude search label"
+msgstr "Lightweight backup: exclude search index data (can be rebuilt in Maintenance)"
+
+msgid "Compress gzip label"
+msgstr "Compress file in GZIP format (.sql.gz)"
+
+msgid "Download backup btn"
+msgstr "Download backup"
+
+msgid "Import info warning"
+msgstr "WARNING: This action will completely overwrite the current forum tables with the imported file. The board will automatically switch to maintenance mode during the process."
+
+msgid "Import legend"
+msgstr "Restore a backup (.sql or .sql.gz)"
+
+msgid "Import file caption"
+msgstr "Backup file to import"
+
+msgid "Import confirm label"
+msgstr "I confirm that I want to replace the current database"
+
+msgid "Import submit btn"
+msgstr "Import and replace database"
+
+msgid "Default maintenance restore msg"
+msgstr "Database restoration in progress. Please wait a few moments."
+
+msgid "Err post max size"
+msgstr "The uploaded file exceeds the server maximum size (post_max_size)."
+
+msgid "Err no confirm"
+msgstr "You must check the confirmation box."
+
+msgid "Err upload code %s"
+msgstr "Error while uploading the file (code: %s)."
+
+msgid "Err invalid extension"
+msgstr "The file must have a .sql or .sql.gz extension."
+
+msgid "Err zlib missing"
+msgstr "The PHP zlib extension is not enabled on this server to read .gz files."
+
+msgid "Err invalid token"
+msgstr "Invalid security token."
+
+msgid "Err sql import %s"
+msgstr "SQL error during import: %s"
+
+msgid "Success restore banner %s"
+msgstr "Database successfully restored (%s queries executed)."
+
+msgid "Success restore body %s"
+msgstr "Restoration completed (%s queries executed)."
