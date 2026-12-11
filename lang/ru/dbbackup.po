@@ -1,0 +1,82 @@
+#
+msgid ""
+msgstr ""
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Project-Id-Version: ForkBB\n"
+"POT-Creation-Date: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: ForkBB <mio.visman@yandex.ru>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+
+msgid "Database backup nav"
+msgstr "Бэкап БД"
+
+msgid "Database backup title"
+msgstr "Резервное копирование базы данных"
+
+msgid "Database restore title"
+msgstr "Восстановление базы данных"
+
+msgid "Export legend"
+msgstr "Экспорт базы данных"
+
+msgid "Export info"
+msgstr "Скачайте полную резервную копию (структуру и данные) таблиц БД форума."
+
+msgid "Exclude search label"
+msgstr "Облегченное резервное копирование: исключить данные поискового индекса (их можно восстановить в разделе «Обслуживание»)"
+
+msgid "Compress gzip label"
+msgstr "Сжать файл в формате GZIP (.sql.gz)"
+
+msgid "Download backup btn"
+msgstr "Скачать резервную копию"
+
+msgid "Import info warning"
+msgstr "ВНИМАНИЕ: Это действие приведет к полной перезаписи текущих таблиц форума данными из импортируемого файла. На время выполнения этой операции форум будет автоматически переведен в режим обслуживания."
+
+msgid "Import legend"
+msgstr "Восстановление базы данных из резервной копии (.sql или .sql.gz)"
+
+msgid "Import file caption"
+msgstr "Файл резервной копии для импорта"
+
+msgid "Import confirm label"
+msgstr "Я подтверждаю, что хочу заменить текущую базу данных"
+
+msgid "Import submit btn"
+msgstr "Импортировать и заменить БД"
+
+msgid "Default maintenance restore msg"
+msgstr "Идёт восстановление базы данных. Пожалуйста, подождите немного."
+
+msgid "Err post max size"
+msgstr "Загружаемый файл превышает максимально допустимый на сервере размер (post_max_size)."
+
+msgid "Err no confirm"
+msgstr "Вам необходимо отметить поле подтверждения."
+
+msgid "Err upload code %s"
+msgstr "Ошибка при загрузке файла (код: %s)."
+
+msgid "Err invalid extension"
+msgstr "Файл должен иметь расширение .sql или .sql.gz."
+
+msgid "Err zlib missing"
+msgstr "На этом сервере не включено расширение PHP zlib, необходимое для чтения файлов .gz."
+
+msgid "Err invalid token"
+msgstr "Неверный токен безопасности."
+
+msgid "Err sql import %s"
+msgstr "Ошибка SQL при импорте: %s"
+
+msgid "Success restore banner %s"
+msgstr "База данных успешно восстановлена ​​(выполнено запросов: %s)."
+
+msgid "Success restore body %s"
+msgstr "Восстановление завершено (выполнено запросов: %s)."
