@@ -11,7 +11,10 @@ msgid "Database backup nav"
 msgstr "Database Backup"
 
 msgid "Database backup title"
-msgstr "Database Backup & Restore"
+msgstr "Database Backup"
+
+msgid "Database restore title"
+msgstr "Database Restore"
 
 msgid "Export legend"
 msgstr "Export database"
